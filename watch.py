@@ -28,8 +28,12 @@ budget, matches = args.max_cents, []
 for page, (field, shown) in LISTS.items():
     if budget <= 0:
         break
+    share = budget // (len(LISTS) - list(LISTS).index(page))
+    if share < 5:
+        print(f"\n{page}: skipped, --max-cents is spent")
+        continue
     try:
-        new = rows(page, budget // (len(LISTS) - list(LISTS).index(page)), new_only=True)
+        new = rows(page, share, new_only=True)
     except SpecStreamError as error:
         raise SystemExit(str(error)) from None
     budget -= 5 * len(new)

@@ -72,7 +72,7 @@ rows("/data/fda-clearances", max_cents=500, new_only=True)         # only the ro
 | Rows by API | 5¢ a row the first time, free after |
 | A whole list as CSV or Excel, from its page | 5¢ a row for the first 2,000 rows and 1¢ after |
 | [Monthly Pro Pass](https://specstream.ai/v1/billing/credit-plans/checkout?plan=starter) | $49 a month: 5,000 ready list rows a month across every list and $49 of API credit |
-| Free credit on sign-up | $2, no card |
+| Free credit on sign-up | $2, which is 2,000 fast searches, no card |
 | Fast web search / Extract API | $1 per 1,000 searches / $0.80 per 1,000 pages |
 
 

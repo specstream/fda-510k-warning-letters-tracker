@@ -33,7 +33,7 @@ class SpecStreamError(RuntimeError):
 
 
 def _call(path: str, params: dict | None = None, key: str | None = None, body: dict | None = None) -> dict:
-    query = urllib.parse.urlencode({k: v for k, v in (params or {}).items() if v not in (None, "", False)})
+    query = urllib.parse.urlencode({k: v for k, v in (params or {}).items() if v is not None and v != "" and v is not False})
     headers = {"User-Agent": USER_AGENT, "Accept": "application/json"}
     if key:
         headers["Authorization"] = f"Bearer {key}"
