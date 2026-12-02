@@ -25,8 +25,8 @@ Without a key, each prints the 10 newest rows. Narrow by panel, year, state, off
 
 ```bash
 python find_lists.py "fda clearances orthopedic"
-#     1,059  /data/fda-clearances/panel/orthopedic
-#       512  /data/fda-clearances/panel/orthopedic/year/2026
+#     1,059  $    52.95  /data/fda-clearances/panel/orthopedic
+#       512  $    25.60  /data/fda-clearances/panel/orthopedic/year/2026
 
 python recipes/device_clearances.py --list /data/fda-clearances/panel/orthopedic/year/2026
 python recipes/warning_letters.py --list /data/fda-warning-letters/subject/drug-manufacturing/2026
