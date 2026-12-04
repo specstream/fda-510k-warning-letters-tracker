@@ -87,7 +87,7 @@ rows("/data/fda-clearances", max_cents=500, new_only=True)         # only the ro
 
 * Free tools: [Dataset finder](https://specstream.ai/tools/dataset-finder), [VC investor finder](https://specstream.ai/tools/vc-investor-finder)
 * Open datasets with a DOI on Zenodo: [FDA warning letters, December 2024 to November 2026](https://zenodo.org/records/24814053)
-* Monthly plans: Starter $49, Growth $199, Scale $499 and Enterprise from $2,500, each fee paid back as API credit. Every new account starts with $2 of credit, no card: [specstream.ai/pricing](https://specstream.ai/pricing)
+* Monthly plans: Starter $49, Growth $199 and Scale $499, each fee paid back as API credit; Enterprise from $2,500 a month. Every new account starts with $2 of credit, no card: [specstream.ai/pricing](https://specstream.ai/pricing)
 
 ## License
 
